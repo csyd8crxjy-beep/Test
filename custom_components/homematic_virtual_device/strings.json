@@ -1,0 +1,11 @@
+{
+  "title": "Homematic Virtual Device",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Create a virtual device",
+        "description": "Select source entities and name your device."
+      }
+    }
+  }
+}

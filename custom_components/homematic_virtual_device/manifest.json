@@ -1,0 +1,9 @@
+{
+  "domain": "homematic_virtual_device",
+  "name": "Homematic Virtual Device",
+  "version": "1.0.0",
+  "config_flow": true,
+  "requirements": [],
+  "codeowners": ["@yourgithubname"],
+  "iot_class": "local_polling"
+}
